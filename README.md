@@ -2,7 +2,7 @@
 
 A responsive recreation of the [Accredian Enterprise](https://enterprise.accredian.com/) landing page, built with Next.js (App Router) and Tailwind CSS.
 
-**Live demo:** _add your Vercel URL here_
+**Live demo:** https://accredian-enterprise-cyan.vercel.app
 
 ## Tech Stack
 
